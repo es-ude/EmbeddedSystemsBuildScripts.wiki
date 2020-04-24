@@ -29,6 +29,7 @@ The installation slightly differs between Ubuntu versions. Please take a look [h
 
 - `apt update`
 - `apt install gcc-arm-none-eabi`
+- `apt install libnewlib-arm-none-eabi`
 - create Toolchain and Platform definitions for your project (pending feature request)
 
 
