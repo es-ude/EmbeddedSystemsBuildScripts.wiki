@@ -13,7 +13,8 @@ The installation slightly differs between Ubuntu versions. Please take a look [h
 #### Second Step: Install Bazelisk
 
 - run `go get github.com/bazelbuild/bazelisk`
-- add the following to your path variable. This changes depending on wheter you want to use bazelisk only for your user, or systemwide.
+- add the following to your path variable: `export PATH=$PATH:$(go env GOPATH)/bin`
+    - This changes depending on wheter you want to use bazelisk only for your user, or systemwide.
 - you may also want to symlink bazelisk to bazel, but that's not really neccessary and for advanced usage
 
 ### macOS
